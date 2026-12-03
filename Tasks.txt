@@ -2,6 +2,8 @@ insp floflis os footer tree + floflis platform slideshow:
 https://developers.plasmmer.com/ -> https://floflis.com/
 https://developers.plasmmer.com/EveryoneCan/ -> https://floflis.com/os/
 
+- recover floflis.com
+
 decrease floflis platform icon; plain version
 
 - ./spotlight-familiar: video-GIF abt Explore, taskbar Task Manager, showDesktop btn (Ubiquity need to show same video)
